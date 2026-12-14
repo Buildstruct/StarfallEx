@@ -795,13 +795,14 @@ function wire_library.getComponentName(ent)
 end
 
 --- Gets the component name of an entity
+-- @class function
 -- @param Entity ent Entity to get the component name of
 -- @return string Component name or false
 ent_methods.getComponentName = wire_library.getComponentName
 
 --- Sets the component name of an entity
 -- @param Entity ent Entity to set the component name of
--- @param string the name or nil
+-- @param String the name or nil
 function wire_library.setComponentName(ent, name)
 	checkluatype(ent, TYPE_ENTITY)
 	ent = eunwrap(ent)
@@ -817,8 +818,9 @@ function wire_library.setComponentName(ent, name)
 end
 
 --- Sets the component name of an entity
+-- @class function
 -- @param Entity ent Entity to set the component name of
--- @param string the name or nil
+-- @param String the name or nil
 ent_methods.setComponentName = wire_library.setComponentName
 
 --- Returns an entities wirelink
