@@ -798,7 +798,7 @@ end
 -- @class function
 -- @param Entity ent Entity to get the component name of
 -- @return string Component name or false
-ent_methods.getComponentName = wire_library.getComponentName
+ents_methods.getComponentName = wire_library.getComponentName
 
 --- Sets the component name of an entity
 -- @param Entity ent Entity to set the component name of
@@ -821,7 +821,7 @@ end
 -- @class function
 -- @param Entity ent Entity to set the component name of
 -- @param String the name or nil
-ent_methods.setComponentName = wire_library.setComponentName
+ents_methods.setComponentName = wire_library.setComponentName
 
 --- Returns an entities wirelink
 -- @class function
