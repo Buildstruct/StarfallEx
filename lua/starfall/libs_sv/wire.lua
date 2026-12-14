@@ -789,7 +789,6 @@ end
 -- @param Entity ent Entity to get the component name of
 -- @return string Component name or false
 function wire_library.getComponentName(ent)
-	checkluatype(ent, TYPE_ENTITY)
 	ent = eunwrap(ent)
 	return ent:GetNW2String("WireName", false)
 end
@@ -804,7 +803,6 @@ ents_methods.getComponentName = wire_library.getComponentName
 -- @param Entity ent Entity to set the component name of
 -- @param String the name or nil
 function wire_library.setComponentName(ent, name)
-	checkluatype(ent, TYPE_ENTITY)
 	ent = eunwrap(ent)
 	checkpermission(instance, ent, "wire.setComponentName")
 	ent:SetNW2String("WireName", name or false)
