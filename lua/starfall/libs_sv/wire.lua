@@ -15,7 +15,7 @@ registerprivilege("wire.trigger", "Direct Trigger", "Allows the user to directly
 registerprivilege("wire.read", "Direct Read", "Allows the user to directly read inputs", { entities = {} })
 registerprivilege("wire.getInputs", "Get Inputs", "Allows the user to get Inputs of an entity")
 registerprivilege("wire.getOutputs", "Get Outputs", "Allows the user to get Outputs of an entity")
-registerprivilege("wire.setComponentName", "Edit Component Name", "Allows the user to set the component name of an entity")
+registerprivilege("wire.setComponentName", "Edit Component Name", "Allows the user to set the component name of an entity", { entities = { default = 1 } })
 
 --- Wire library. Handles wire inputs/outputs, wirelinks, etc.
 -- @name wire
