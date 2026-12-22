@@ -17,7 +17,7 @@ local StreamManager = {
 			return function(stream)
 				if self.placeholders[placeholder] then
 					local recipients = SERVER and (instance.data.net.netRecipients[1] and instance.data.net.netRecipients or player.GetHumans()) or nil
-					local stream = net.WriteStream(str, function() end, nocompress, recipients)
+					local stream = net.WriteStream(stream, function() end, nocompress, recipients)
 					if stream then
 						self.writeStreams[stream] = self.placeholders[placeholder]
 					end
