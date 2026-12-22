@@ -10,14 +10,14 @@ local StreamManager = {
 			local active = table.Count(self.writeStreams)+table.Count(self.placeholders)
 			return active<16, active
 		end,
-		addWriteStream = function(self, instance)
+		addWriteStream = function(self, instance, str, nocompress)
 			local placeholder = {}
 			local data = {instance}
 			self.placeholders[placeholder] = data
 			return function(stream)
 				if self.placeholders[placeholder] then
 					local recipients = SERVER and (instance.data.net.netRecipients[1] and instance.data.net.netRecipients or player.GetHumans()) or nil
-					local stream = net.WriteStream(stream, function() end, nocompress, recipients)
+					local stream = net.WriteStream(str, function() end, nocompress, recipients)
 					if stream then
 						self.writeStreams[stream] = self.placeholders[placeholder]
 					end
